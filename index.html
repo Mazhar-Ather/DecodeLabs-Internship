@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DecodeLabs portfolio app showcasing accessible, responsive, and modern frontend work.">
+  <title>DecodeLabs | Frontend Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <section class="brand" aria-label="Brand identity">
+      <h1>DecodeLabs</h1>
+      <p>Warmly engineered frontend experiences.</p>
+    </section>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <article class="hero" aria-labelledby="hero-title">
+      <section>
+        <h2 id="hero-title">Portfolio-grade work, built for people first.</h2>
+        <p>
+          This demo app is crafted with semantic HTML, modern CSS layout, and vanilla JavaScript.
+          It is optimized for accessibility, responsiveness, and performance.
+        </p>
+        <button id="themeToggle" class="action-button" type="button" aria-label="Toggle visual contrast mode" aria-pressed="false">
+          Enable high contrast
+        </button>
+      </section>
+      <section class="hero-metrics" aria-label="Performance highlights">
+        <h3>Performance Priorities</h3>
+        <ul>
+          <li><strong>LCP:</strong> system fonts loaded fast + compressed visual assets</li>
+          <li><strong>CLS:</strong> stable card dimensions and explicit spacing scales</li>
+          <li><strong>A11y:</strong> keyboard focus, labels, landmark structure, contrast-safe palette</li>
+        </ul>
+      </section>
+    </article>
+
+    <article id="projects" aria-labelledby="projects-title">
+      <header class="section-header">
+        <h2 id="projects-title">Featured Projects</h2>
+        <p>Filter projects by focus area using the controls below.</p>
+      </header>
+
+      <nav class="project-filters" aria-label="Project category filters">
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="accessibility" aria-pressed="false">Accessibility</button>
+        <button class="filter-btn" type="button" data-filter="ui" aria-pressed="false">UI Systems</button>
+        <button class="filter-btn" type="button" data-filter="performance" aria-pressed="false">Performance</button>
+      </nav>
+
+      <section class="project-grid" aria-live="polite" aria-label="Project list">
+        <section class="project-card" data-category="accessibility ui">
+          <h3>Aural Navigator</h3>
+          <p>Screen-reader focused wayfinding interface for large educational campuses.</p>
+          <p><strong>Focus:</strong> Accessible IA + semantic controls</p>
+        </section>
+        <section class="project-card" data-category="performance ui">
+          <h3>Pulse Commerce</h3>
+          <p>Fast e-commerce front-end optimized for low-bandwidth markets and mid-range devices.</p>
+          <p><strong>Focus:</strong> Core Web Vitals + adaptive components</p>
+        </section>
+        <section class="project-card" data-category="accessibility performance">
+          <h3>CareConnect Portal</h3>
+          <p>Healthcare portal emphasizing clear hierarchy, trust-forward visuals, and robust keyboard support.</p>
+          <p><strong>Focus:</strong> Inclusive forms + reduced cognitive load</p>
+        </section>
+      </section>
+    </article>
+
+    <article id="about" aria-labelledby="about-title">
+      <section class="about-content">
+        <h2 id="about-title">Design Language</h2>
+        <p>
+          We pair grounded tones with clear visual hierarchy to produce interfaces that feel modern, human,
+          and dependable. Every interaction is intentional, and every component is semantically justified.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer id="contact" class="site-footer" aria-label="Contact and legal">
+    <section>
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:hello@decodelabs.dev">hello@decodelabs.dev</a></p>
+      <p>&copy; 2026 DecodeLabs. Built with HTML, CSS, and JavaScript.</p>
+    </section>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
